@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Preemptive reply",
+    "description": "Watches the DSH chat composer draft, judges whether a simple answer is ready, and pre-generates a text-only reply with your existing DSH models. After the configured typing pause the answer appears on its own, and Enter appends the question below it without starting a model turn. The master switch is off by default; turning it on consumes model quota.",
+    "detail": "docs/DETAIL.md"
+  }
+}
