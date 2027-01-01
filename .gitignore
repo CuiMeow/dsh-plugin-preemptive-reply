@@ -1,0 +1,15 @@
+node_modules/
+*.tgz
+*.log
+.DS_Store
+Thumbs.db
+
+# Local secrets / environment files
+.env
+.env.*
+!.env.example
+*.local
+
+# Local session captures or test artifacts
+*.jsonl.zstd
+*.zst
